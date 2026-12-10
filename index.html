@@ -5,21 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Я — студент ВШЭ</title>
   <link rel="stylesheet" href="./styles.css">
+  <style>
+    #campus-photo img {
+      border: 1px solid #d6dde4;
+    }
+
+    #campus-photo figcaption {
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
   <header>
     <nav aria-label="Основная навигация">
-      <a href="./index.html" aria-current="page">Главная</a>
-      <a href="./feedback.html">Обратная связь</a>
+      <ul class="menu">
+        <li><a href="./index.html" aria-current="page">Главная</a></li>
+        <li><a href="./feedback.html">Обратная связь</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
     <h1>Я — студент ВШЭ</h1>
-    <p>Учусь в МИЭМ ВШЭ на <strong>4-м курсе</strong> прикладной математики.</p>
-    <figure>
+    <p>Учусь в МИЭМ ВШЭ на <strong style="white-space: nowrap;">4-м курсе</strong> прикладной математики.</p>
+    <figure id="campus-photo">
       <img src="./miem.png" width="1000" height="667" alt="Здание МИЭМ ВШЭ">
-      <figcaption>Корпус МИЭМ ВШЭ</figcaption>
+      <figcaption style="margin-top: 4px;">Корпус МИЭМ ВШЭ</figcaption>
     </figure>
   </main>
 

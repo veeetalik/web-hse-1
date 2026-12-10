@@ -5,19 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Обратная связь</title>
   <link rel="stylesheet" href="./styles.css">
+  <style>
+    .feedback-form label {
+      font-weight: 600;
+    }
+
+    .feedback-form textarea {
+      min-height: 84px;
+    }
+  </style>
 </head>
 <body>
   <header>
     <nav aria-label="Основная навигация">
-      <a href="./index.html">Главная</a>
-      <a href="./feedback.html" aria-current="page">Обратная связь</a>
+      <ul class="menu">
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./feedback.html" aria-current="page">Обратная связь</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
     <h1>Обратная связь</h1>
     <p>Учебная форма для проверки полей.</p>
-    <form onsubmit="return false">
+    <form class="feedback-form" onsubmit="return false">
       <p>
         <label for="name">Имя</label>
         <input id="name" type="text" required>
@@ -36,10 +47,12 @@
       </p>
       <p>
         <label for="message">Сообщение</label>
-        <textarea id="message" rows="4" required></textarea>
+        <textarea id="message" rows="4" required style="resize: vertical;"></textarea>
       </p>
-      <button type="submit">Проверить поля</button>
-      <button type="reset">Очистить</button>
+      <div class="form-actions">
+        <button type="submit">Проверить поля</button>
+        <button type="reset">Очистить</button>
+      </div>
     </form>
   </main>
 
