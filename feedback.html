@@ -3,126 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Форма обратной связи для студенческого дневника ВШЭ.">
-  <title>Обратная связь · Студенческий дневник</title>
+  <title>Обратная связь</title>
   <link rel="stylesheet" href="./styles.css">
-  <script src="./feedback.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">К содержанию</a>
-  <header class="site-header">
-    <div class="site-shell header-inner">
-      <a class="brand" href="./index.html">
-        <span class="brand-mark" aria-hidden="true">ВШЭ</span>
-        Студенческий дневник
-      </a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul>
-          <li><a href="./index.html">Главная</a></li>
-          <li><a href="./feedback.html" aria-current="page">Обратная связь</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header>
+    <nav aria-label="Основная навигация">
+      <a href="./index.html">Главная</a>
+      <a href="./feedback.html" aria-current="page">Обратная связь</a>
+    </nav>
   </header>
 
-  <main class="site-shell" id="main">
-    <section class="feedback-layout" aria-labelledby="feedback-title">
-      <div class="feedback-intro">
-        <h1 id="feedback-title">Обратная связь</h1>
-        <p>Поделитесь впечатлением от дневника, задайте вопрос об учебе или предложите тему для новой заметки.</p>
-        <p id="form-note"><small>Это учебная форма. Заполненное сообщение появится в предпросмотре на этой странице.</small></p>
-      </div>
-
-      <form class="feedback-form" method="post" aria-describedby="form-note">
-        <fieldset>
-          <legend>О вас</legend>
-          <div class="form-grid">
-            <div class="form-field">
-              <label for="name">Имя <span aria-hidden="true">*</span></label>
-              <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
-            </div>
-            <div class="form-field">
-              <label for="email">Электронная почта</label>
-              <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254">
-            </div>
-            <div class="form-field">
-              <label for="campus">Кампус</label>
-              <input id="campus" name="campus" type="text" list="campuses" placeholder="Выберите или впишите" maxlength="60">
-              <datalist id="campuses">
-                <option value="Москва"></option>
-                <option value="Санкт-Петербург"></option>
-                <option value="Нижний Новгород"></option>
-                <option value="Пермь"></option>
-              </datalist>
-            </div>
-            <div class="form-field">
-              <label for="year">Курс</label>
-              <input id="year" name="year" type="number" min="1" max="6" step="1" placeholder="Например, 4">
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Сообщение</legend>
-          <div class="form-grid">
-            <div class="form-field">
-              <label for="topic">Тема <span aria-hidden="true">*</span></label>
-              <select id="topic" name="topic" required>
-                <option value="" selected disabled>Выберите тему</option>
-                <optgroup label="Учеба">
-                  <option>Занятия и курсы</option>
-                  <option>Проекты</option>
-                </optgroup>
-                <optgroup label="Дневник">
-                  <option>Идея для заметки</option>
-                  <option>Работа сайта</option>
-                </optgroup>
-                <option>Другое</option>
-              </select>
-            </div>
-            <div class="form-field">
-              <label for="event-date">Дата события</label>
-              <input id="event-date" name="eventDate" type="date" aria-describedby="event-date-note">
-              <small id="event-date-note">Заполните, если пишете о конкретном занятии или событии.</small>
-            </div>
-          </div>
-
-          <fieldset class="form-options">
-            <legend>Тип обращения</legend>
-            <label><input type="radio" name="kind" value="Вопрос" checked> Вопрос</label>
-            <label><input type="radio" name="kind" value="Предложение"> Предложение</label>
-            <label><input type="radio" name="kind" value="Отзыв"> Отзыв</label>
-          </fieldset>
-
-          <div class="form-field">
-            <label for="message">Текст сообщения <span aria-hidden="true">*</span></label>
-            <textarea id="message" name="message" rows="5" maxlength="1200" required placeholder="Что вы хотите рассказать?"></textarea>
-          </div>
-        </fieldset>
-
-        <label class="form-check"><input type="checkbox" name="showEmail"> Показать адрес почты в предпросмотре</label>
-        <p class="form-note"><small>Поля со звездочкой обязательны.</small></p>
-        <div class="form-actions">
-          <button type="submit" disabled>Предпросмотр</button>
-          <button type="reset">Очистить</button>
-        </div>
-        <noscript><p>Для предпросмотра включите JavaScript в браузере.</p></noscript>
-        <p class="form-status" role="status" id="form-status"></p>
-
-        <section class="form-preview" aria-labelledby="preview-title" hidden>
-          <h2 id="preview-title">Предпросмотр сообщения</h2>
-          <dl id="preview-details"></dl>
-          <p id="preview-message"></p>
-        </section>
-      </form>
-    </section>
+  <main>
+    <h1>Обратная связь</h1>
+    <p>Учебная форма для проверки полей.</p>
+    <form onsubmit="return false">
+      <p>
+        <label for="name">Имя</label>
+        <input id="name" type="text" required>
+      </p>
+      <p>
+        <label for="email">Электронная почта</label>
+        <input id="email" type="email" required>
+      </p>
+      <p>
+        <label for="topic">Тема</label>
+        <select id="topic">
+          <option value="study">Учеба</option>
+          <option value="site">Сайт</option>
+          <option value="other">Другое</option>
+        </select>
+      </p>
+      <p>
+        <label for="message">Сообщение</label>
+        <textarea id="message" rows="4" required></textarea>
+      </p>
+      <button type="submit">Проверить поля</button>
+      <button type="reset">Очистить</button>
+    </form>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-shell footer-inner">
-      <small>Студенческий дневник · НИУ ВШЭ</small>
-      <a href="./index.html">На главную</a>
-    </div>
+  <footer>
+    <small>Учебная работа по веб-программированию</small>
   </footer>
 </body>
 </html>
