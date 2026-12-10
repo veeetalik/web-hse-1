@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Студенческий дневник об учебе на прикладной математике в МИЭМ НИУ ВШЭ.">
+  <title>Я — студент ВШЭ · Студенческий дневник</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">ВШЭ</span>
+        Студенческий дневник
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="./index.html" aria-current="page">Главная</a></li>
+          <li><a href="./feedback.html">Обратная связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><abbr title="Московский институт электроники и математики">МИЭМ</abbr> <span aria-hidden="true">/</span> 4-й курс</p>
+        <h1 id="hero-title">Я — студент <span>ВШЭ</span></h1>
+        <p class="hero-lead">Учусь на прикладной математике. Здесь рассказываю, какие задачи мы решаем и как теория превращается в код.</p>
+        <a class="button button-primary" href="#study">Об учебе <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-figure">
+        <img src="./miem-campus.svg" width="880" height="660"
+             alt="Иллюстрация корпуса МИЭМ ВШЭ в Строгино">
+        <figcaption>Корпус МИЭМ ВШЭ в Строгино · иллюстрация</figcaption>
+      </figure>
+    </section>
+
+    <section class="study-section" id="study" aria-labelledby="study-title">
+      <div class="section-heading">
+        <h2 id="study-title">Что я изучаю</h2>
+        <p>На <strong>прикладной математике</strong> мы разбираем модели, пишем программы и проверяем, как они работают на примерах.</p>
+      </div>
+      <div class="study-grid">
+        <article class="note">
+          <h3>Численные методы</h3>
+          <p>На практике строим сетку, приближаем решение в ее узлах и смотрим, как шаг влияет на погрешность.</p>
+          <p class="math-note"><var>x</var><sub>j</sub> = <var>j</var><var>h</var>, где <var>h</var> — шаг сетки.</p>
+        </article>
+        <article class="note">
+          <h3>Теория управления</h3>
+          <p>По модели системы определяем, <em>устойчива ли она</em>, и выясняем, как меняется отклик при изменении параметров.</p>
+          <p class="math-note">Пример модели: <var>G</var>(<var>s</var>) = 1/(<var>s</var> + 1).</p>
+        </article>
+        <article class="note">
+          <h3>Веб-программирование</h3>
+          <p>На этой практике я использую <abbr title="HyperText Markup Language">HTML</abbr> для структуры страниц, а <abbr title="Cascading Style Sheets">CSS</abbr> для их оформления.</p>
+          <p class="math-note"><code>&lt;main&gt;</code> обозначает основное содержимое страницы.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="coursework" aria-labelledby="coursework-title">
+      <div>
+        <h2 id="coursework-title">От задачи к результату</h2>
+        <table>
+          <caption>Примеры учебных заданий</caption>
+          <thead>
+            <tr><th scope="col">Предмет</th><th scope="col">Что делаем</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Численные методы</th><td>Решаем уравнение теплопроводности на сетке</td></tr>
+            <tr><th scope="row">Теория управления</th><td>Строим частотные характеристики системы</td></tr>
+            <tr><th scope="row">Веб-программирование</th><td>Практика <b>«Я — студент ВШЭ»</b>. Верстаем связанные страницы и форму.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="study-aside" aria-labelledby="routine-title">
+        <h3 id="routine-title">Как разбираю новую задачу</h3>
+        <ol>
+          <li>Записываю условие и исходные данные.</li>
+          <li>Решаю простой пример вручную.</li>
+          <li>Пишу программу и сверяю результат с примером.</li>
+        </ol>
+        <details>
+          <summary>Как проверяю численное решение</summary>
+          <p>Уменьшаю шаг сетки и сравниваю результаты. Например, если погрешность пропорциональна <var>h</var><sup>2</sup>, то при уменьшении шага вдвое ожидаю, что погрешность станет примерно в четыре раза меньше.</p>
+        </details>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell footer-inner">
+      <small>Студенческий дневник · НИУ ВШЭ</small>
+      <address><a href="./feedback.html">Обратная связь</a></address>
+    </div>
+  </footer>
+</body>
+</html>
